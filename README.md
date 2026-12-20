@@ -148,6 +148,4 @@ HACKING IS NOT A HOBBY, BUT A WAY OF LIFE 🎯
 I have developed Man Eye because I am passionate about this.
 Donations are one of the many ways to support what I do.
 
-[Donate](https://www.paypal.com/paypalme/hackingpassion)
-
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/paypalme/hackingpassion)
